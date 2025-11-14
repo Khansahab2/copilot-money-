@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>InvestMate</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Sidebar Section -->
+        <div class="sidebar">
+            <div class="sidebar-header">
+                <h1>InvestMate</h1>
+                <p>AI Investment Education</p>
+            </div>
+            <button class="new-chat-btn">+ New Chat</button>
+            <div class="sidebar-footer">
+                <div class="learning-mode">
+                    <!-- Simple book icon using text, can be replaced with an SVG -->
+                    <span>&#128214;</span> 
+                    Learning Mode
+                </div>
+            </div>
+        </div>
+
+        <!-- Main Chat Area -->
+        <main class="chat-area">
+            <div class="chat-log" id="chat-log">
+                <!-- Chat messages will appear here -->
+            </div>
+            <div class="chat-input-container">
+                <div class="chat-input-area">
+                    <input type="text" id="user-input" placeholder="Ask about stocks, trading strategies, or market concepts...">
+                    <button id="send-button" aria-label="Send message">
+                        <!-- SVG for the send icon -->
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M2.01 21L23 12L2.01 3L2 10L17 12L2 14L2.01 21Z" fill="white"/>
+                        </svg>
+                    </button>
+                </div>
+                <p class="disclaimer">InvestMate provides educational content only. Not financial advice.</p>
+            </div>
+        </main>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,5 @@
+#!/bin/bash
+
+uv venv
+source .venv/Scripts/activate
+uv pip install -r requirements.txt

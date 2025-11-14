@@ -1,0 +1,292 @@
+/* General Reset & Body Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    background-color: #0D1117; /* Dark background for the whole page */
+    color: #C9D1D9;
+    height: 100vh;
+    overflow: hidden; /* Prevents whole page from scrolling */
+}
+
+/* Main App Layout */
+.app-container {
+    display: flex;
+    height: 100%;
+}
+
+/* Sidebar Styles */
+.sidebar {
+    width: 260px;
+    background-color: #161B22;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    border-right: 1px solid #30363D;
+}
+
+.sidebar-header h1 {
+    font-size: 1.5em;
+    color: #F0F6FC;
+}
+
+.sidebar-header p {
+    font-size: 0.9em;
+    color: #8B949E;
+}
+
+.new-chat-btn {
+    background-color: #238636; /* A slightly different but accessible green */
+    color: white;
+    border: none;
+    border-radius: 6px;
+    padding: 10px;
+    margin-top: 20px;
+    text-align: left;
+    font-size: 1em;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+/* In the screenshot it's blue, let's use a nice blue */
+.new-chat-btn {
+    background-color: #3882F6;
+    font-weight: 500;
+}
+
+.new-chat-btn:hover {
+    background-color: #1F6FEB;
+}
+
+.sidebar-footer {
+    margin-top: auto; /* Pushes this section to the bottom */
+}
+
+.learning-mode {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 10px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 0.9em;
+}
+.learning-mode:hover {
+    background-color: #21262D;
+}
+.learning-mode span {
+    font-size: 1.2em;
+}
+
+/* Main Chat Area Styles */
+.chat-area {
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+    position: relative; /* For positioning the input area */
+}
+
+.chat-log {
+    flex-grow: 1;
+    padding: 20px 20px 150px 20px; /* Add bottom padding to not be hidden by input */
+    overflow-y: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+/* Message Styles */
+.message {
+    padding: 12px 18px;
+    border-radius: 18px;
+    max-width: 80%;
+    line-height: 1.5;
+    white-space: pre-wrap;
+    font-size: 1em;
+}
+
+.user-message {
+    background-color: #21262D; /* A subtle dark color for user */
+    color: #F0F6FC;
+    align-self: flex-end;
+    border-bottom-right-radius: 4px;
+}
+
+.bot-message {
+    background-color: #30363D; /* Slightly lighter for the bot */
+    color: #F0F6FC;
+    align-self: flex-start;
+    border-bottom-left-radius: 4px;
+}
+
+/* Input Area Styles */
+.chat-input-container {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    padding: 20px;
+    background: linear-gradient(to top, #0D1117 50%, transparent); /* Fades into the background */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.chat-input-area {
+    width: 100%;
+    max-width: 800px;
+    display: flex;
+    align-items: center;
+    background-color: #161B22;
+    border: 1px solid #30363D;
+    border-radius: 8px;
+    padding: 5px;
+}
+
+#user-input {
+    flex-grow: 1;
+    background-color: transparent;
+    border: none;
+    color: #C9D1D9;
+    padding: 12px 15px;
+    font-size: 1em;
+    outline: none;
+}
+#user-input::placeholder {
+    color: #8B949E;
+}
+
+#send-button {
+    background-color: #3882F6;
+    border: none;
+    border-radius: 6px;
+    width: 40px;
+    height: 40px;
+    margin: 5px;
+    cursor: pointer;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: background-color 0.2s;
+}
+#send-button:hover {
+    background-color: #1F6FEB;
+}
+#send-button svg path {
+    fill: #ffffff;
+}
+
+.disclaimer {
+    font-size: 0.75em;
+    color: #8B949E;
+    margin-top: 10px;
+    text-align: center;
+}
+
+/* --- ADD THIS CSS TO THE END OF YOUR FILE --- */
+
+/* Utility class to hide elements */
+.hidden {
+    display: none !important;
+}
+
+/* Login Screen Styles */
+.login-container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    gap: 15px;
+    padding: 20px;
+}
+.login-container h1 {
+    font-size: 2.5em;
+    color: #F0F6FC;
+}
+#auth-form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    width: 100%;
+    max-width: 320px;
+}
+#auth-form input {
+    background-color: #161B22;
+    border: 1px solid #30363D;
+    border-radius: 6px;
+    padding: 12px;
+    color: #C9D1D9;
+    font-size: 1em;
+}
+#auth-form button {
+    background-color: #3882F6;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    padding: 12px;
+    font-size: 1em;
+    font-weight: 500;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+#auth-form button:hover {
+    background-color: #1F6FEB;
+}
+
+/* Sessions List (Chat History) Styles */
+#sessions-list {
+    list-style: none;
+    margin-top: 20px;
+    flex-grow: 1;
+    overflow-y: auto;
+}
+#sessions-list li {
+    padding: 10px;
+    margin-bottom: 5px;
+    border-radius: 6px;
+    cursor: pointer;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    font-size: 0.9em;
+}
+#sessions-list li:hover {
+    background-color: #21262D;
+}
+#sessions-list li.active {
+    background-color: #3882F6;
+    color: white;
+}
+
+/* User Profile / Logout section in footer */
+.user-profile {
+    border-top: 1px solid #30363D;
+    padding-top: 15px;
+}
+#user-email-display {
+    font-size: 0.8em;
+    color: #8B949E;
+    word-break: break-all;
+    margin-bottom: 10px;
+}
+#logout-button {
+    width: 100%;
+    padding: 8px;
+    background-color: #DA3633;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+#logout-button:hover {
+    background-color: #b92521;
+}
+
+/* Rename your old button ID to new one */
+#new-chat-button {
+    width: 100%; /* Make it full-width */
+}
